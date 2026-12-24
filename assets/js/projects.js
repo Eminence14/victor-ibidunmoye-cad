@@ -39,7 +39,7 @@ window.PROJECTS = [
   ],
   "video": {
    "playback": "__MUX_PLAYBACK_ID__",
-   "poster": 34.5,
+   "poster": 33.5,
    "title": "One full job, start to finish",
    "alt": "Animation: an operator loads a steel bar with an overhead crane, enters the length and angle, stands clear while the machine clamps and cuts, then carries the finished part to the next process"
   },
