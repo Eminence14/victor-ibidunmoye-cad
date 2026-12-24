@@ -1,6 +1,6 @@
 # Victor Ibidunmoye: portfolio
 
-The source for [cad.victoribidunmoye.me](https://cad.victoribidunmoye.me). Twelve
+The source for [cad.victoribidunmoye.me](https://cad.victoribidunmoye.me). Fifteen
 machines and products in three categories (machine design, mechanism design and
 product design), each with a case study.
 

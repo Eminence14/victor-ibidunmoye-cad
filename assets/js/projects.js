@@ -19,6 +19,152 @@ window.CATEGORIES = [
 window.CAVEAT = "This page describes design intent and the reasoning behind it. No measured performance or test data is published for this project yet. Where a number would have been a guess, it has been left out.";
 window.PROJECTS = [
  {
+  "slug": "automated-cutting-machine",
+  "title": "Automated Cutting Machine",
+  "cat": "Machine Design",
+  "featured": true,
+  "folder": "Automated Cutting Machine",
+  "status": "Concept design, CAD and factory film complete; not yet prototyped",
+  "role": "Mechanical designer: concept, machine layout, mechanisms, assembly, manufacturing study, film",
+  "tools": [
+   "SolidWorks",
+   "Blender"
+  ],
+  "engineering": [
+   "Up-cut saw",
+   "Rotating saw head",
+   "Servo bar feed",
+   "Pneumatic clamping",
+   "Interlocked guarding"
+  ],
+  "video": {
+   "playback": "__MUX_PLAYBACK_ID__",
+   "poster": 34.5,
+   "title": "One full job, start to finish",
+   "alt": "Animation: an operator loads a steel bar with an overhead crane, enters the length and angle, stands clear while the machine clamps and cuts, then carries the finished part to the next process"
+  },
+  "summary": "A machine that takes over the measuring, marking and cutting of steel sections. Load the bar, enter the length and the angle, and step back.",
+  "lead": "In many workshops, RHS, pipes, angle bars, flat bars and channels are still cut by hand. This machine takes that job over: the operator loads a bar, enters the length and the angle, and steps back while it feeds, clamps, cuts and delivers each part. It is a concept, designed around what a local workshop can build and repair.",
+  "imgs": [
+   {
+    "n": 1,
+    "alt": "The automated cutting machine at work in a factory: the operator stands clear in safety gear while the saw cuts behind closed clear guards"
+   },
+   {
+    "n": 8,
+    "alt": "Studio render of the machine: the guarded saw cell in the middle, the roller outfeed and discharge chute on the left, and the operator console on the right"
+   },
+   {
+    "n": 5,
+    "alt": "The operator uses an overhead crane to set a long steel bar on the infeed rollers"
+   },
+   {
+    "n": 3,
+    "alt": "The operator at the console, with the screen showing a 45 degree angle and a 700 millimetre length"
+   },
+   {
+    "n": 4,
+    "alt": "Inside the saw cell: two orange clamp carriages on the table, one on each side of the blade slot"
+   },
+   {
+    "n": 2,
+    "alt": "Close-up of the cut: the blade rises through the table and the steel bar, with chips collecting beside it"
+   },
+   {
+    "n": 6,
+    "alt": "The operator bends his knees to lift the finished part from the discharge chute"
+   },
+   {
+    "n": 7,
+    "alt": "The operator carries the finished part to the frame assembly area, the next step in the process"
+   }
+  ],
+  "problem": [
+   "On a big batch, cutting steel by hand is the same measurement, the same mark and the same cut, again and again. It is slow and tiring, and after all that effort the pieces are still not always equal.",
+   "The next person pays for it. An angle that is slightly off becomes a gap filled with weld, a wrong cut sends good steel to the scrap pile, and someone is standing too close to a blade with no guard. This is normal in many local manufacturing companies in Nigeria, and it is not a skill problem. It is skilled people doing a job that should belong to a machine."
+  ],
+  "requirements": [
+   {
+    "t": "Repeatability",
+    "d": "Length and angle are set once at the console, not measured and marked again for every piece."
+   },
+   {
+    "t": "Angles",
+    "d": "Straight and mitred cuts, up to 60 degrees either way, without turning the bar."
+   },
+   {
+    "t": "Hands off",
+    "d": "The operator does not touch the material between loading the bar and collecting the part."
+   },
+   {
+    "t": "Safety",
+    "d": "The blade is enclosed, and the guard door is interlocked."
+   },
+   {
+    "t": "Local build",
+    "d": "Structure and mechanisms made from stock plate, hollow section and bar with general workshop processes."
+   },
+   {
+    "t": "Local repair",
+    "d": "Bought parts are common catalogue items with more than one supplier."
+   }
+  ],
+  "concept": [
+   "The machine is one straight line. The bar lies on infeed rollers, a feed shuttle grips it and pushes it forward by the set length, the saw cell clamps and cuts it, and the finished part rolls out and slides to a rack.",
+   "The choice that shaped everything else was what should turn for an angled cut: the bar or the saw. Turning a six metre bar needs a lot of floor space and moves the material away from its guides. Here the bar stays still and the saw turns underneath it, so feeding and clamping are the same at every angle."
+  ],
+  "design": [
+   "The saw head hangs from a turntable under the table. It turns to the set angle, locks, then rises so the blade comes up through a slot and cuts from below. When it is not cutting, the blade sits under the table.",
+   "Two clamp carriages hold the bar on both sides of the cut. Each one presses it back against a fence and down onto the table, so neither side can move while the blade is in the steel.",
+   "The operator works from a simple console: a screen that shows the angle, length and part count, a dial, four keys and an emergency stop. Clear guards enclose the cutting area, so the work stays visible from outside."
+  ],
+  "decisions": [
+   {
+    "q": "Why turn the saw and not the bar?",
+    "a": [
+     "A long bar swinging across a workshop needs space and is hard to support. Keeping it in one line means one feed system and one set of clamps for every angle."
+    ]
+   },
+   {
+    "q": "Why cut from below?",
+    "a": [
+     "The blade is housed under the table and only comes up for the cut, so it is not exposed between parts. It also leaves room for the clamps to sit close to the cut on both sides."
+    ]
+   },
+   {
+    "q": "Why replace the slewing bearing, ring gear and angle encoder?",
+    "a": [
+     "The first version used all three to turn and hold the saw. Each is a specialised import that a local workshop could neither make nor repair.",
+     "The current design uses a turned ring running on eight wheels, a roller chain wrapped on a drum, and a pin that drops into accurately placed holes at the common angles. A lathe, a milling machine and stock bearings cover it."
+    ]
+   },
+   {
+    "q": "Why use a crane for loading?",
+    "a": [
+     "A full bar is too heavy for one person to lift safely, so the layout assumes lifting equipment at the infeed. The finished part in the film is light enough to carry."
+    ]
+   }
+  ],
+  "manufacturing": [
+   "<strong>Structure:</strong> welded hollow section with a thick steel table plate, machined flat on top.",
+   "<strong>Turning mechanism:</strong> rings cut from plate and turned, wheels turned from bar, standard ball bearings and roller chain.",
+   "<strong>Accuracy:</strong> comes from holes placed by coordinates on a milling machine, with adjustable wheels to take up clearance.",
+   "<strong>Bought in:</strong> motors, drives, linear guides, pneumatic cylinders, sensors and controls.",
+   "<strong>Model:</strong> 401 different parts, each sorted by whether it is made locally or bought."
+  ],
+  "outcome": [
+   "Length and angle are entered once and used for every part in the batch.",
+   "One feed and clamping arrangement serves every angle.",
+   "The operator stands outside the guards while the blade is moving.",
+   "The parts most likely to need specialised imports were redesigned for a general workshop.",
+   "The film shows a full job, from loading the bar to carrying the part to the next process."
+  ],
+  "learned": [
+   "Nothing has been built yet, so accuracy, stiffness, wear and cutting performance still have to be proved. The next step is to build and test the turning mechanism and the saw head on their own before committing to the full machine.",
+   "The safety side also needs its own work before a build: a proper risk assessment, and a check of what holds the saw in position if air or power is lost."
+  ]
+ },
+ {
   "slug": "double-wishbone-front-suspension",
   "title": "Double Wishbone Front Suspension",
   "cat": "Mechanism Design",
