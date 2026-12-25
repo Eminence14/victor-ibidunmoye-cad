@@ -38,7 +38,7 @@ window.PROJECTS = [
    "Interlocked guarding"
   ],
   "video": {
-   "playback": "__MUX_PLAYBACK_ID__",
+   "playback": "fSos1p000000l7T4OPILUmZSqF9v7202YdQKTheQ26abFcg",
    "poster": 33.5,
    "title": "One full job, start to finish",
    "alt": "Animation: an operator loads a steel bar with an overhead crane, enters the length and angle, stands clear while the machine clamps and cuts, then carries the finished part to the next process"
