@@ -455,7 +455,7 @@ window.PROJECTS = [
   "status": "Design study",
   "role": "CAD engineer: assembly modelling, mechanism layout, section and cutaway views",
   "tools": [
-   "SolidWorks",
+   "Fusion 360",
    "Assembly modelling",
    "Section views"
   ],
@@ -471,7 +471,7 @@ window.PROJECTS = [
   "imgs": [
    {
     "n": 1,
-    "alt": "Two-stroke engine with integrated compressor: three-quarter render of the assembly on its base, showing the vertical engine cylinder, horizontal compressor and the spur gear pair between them"
+    "alt": "Two-stroke engine with integrated compressor: three-quarter render of the assembly on its base, showing both upright cylinders, one unit raised on a stand, and the spur gear pair between them"
    },
    {
     "n": 4,
@@ -479,7 +479,7 @@ window.PROJECTS = [
    },
    {
     "n": 5,
-    "alt": "Section straight down the compressor cylinder showing the piston, connecting rod, crank web and counterweight behind the drive gear"
+    "alt": "End-on section view along the shafts, showing the piston and connecting rod in line with the flywheel and the large gear"
    },
    {
     "n": 2,
@@ -514,12 +514,12 @@ window.PROJECTS = [
   ],
   "concept": [
    "A belt between the two shafts is the normal answer and is wrong here, for a reason that only applies in this arrangement: both shafts are already fixed to the same base, so the centre distance is exact and permanent. That is the one condition under which gears beat a belt outright: no tension to set, no stretch, no slip, and a ratio that holds whatever the load does.",
-   "The cylinders were set perpendicular, engine vertical and compressor horizontal, so that both heads stay clear of one another and the gear mesh sits in the plane between them."
+   "Both cylinders stand upright, one behind the other along the base. One unit is raised on a stand, so its shaft sits above the other and the gear pair meshes in the space between them, with both heads clear at the top."
   ],
   "design": [
    "Engine and compressor crankshafts run in separate bearing housings on a common base, coupled by a spur pair. Each cylinder carries a piston, gudgeon pin and connecting rod onto a crank web with a counterweight.",
    "The model is built as an assembly of individual parts with real mates, not as a single sculpted body. That is what makes the rest of it possible: piston, rod and crank clearance can be swept through a full revolution, the cutaway and section views on this page come straight out of the model, and a parts list falls out of the assembly tree rather than being typed separately.",
-   "The section down the compressor bore is the deliverable that carries the most information: piston position, rod angle, crank throw and the counterweight, all in one view, with nothing built."
+   "The end-on section is the deliverable that carries the most information: piston position, rod angle and crank throw, all in one view, with nothing built."
   ],
   "decisions": [
    {
@@ -530,9 +530,9 @@ window.PROJECTS = [
     ]
    },
    {
-    "q": "Why perpendicular cylinders rather than parallel?",
+    "q": "Why raise one unit instead of setting both at the same height?",
     "a": [
-     "Two parallel cylinders put both heads in the same working space, and whichever one is behind the other becomes the awkward service job. Setting them at ninety degrees keeps both heads clear and drops the gear mesh naturally into the plane between the two shafts."
+     "Because the two shafts need a fixed vertical distance between them for the gears to mesh. Raising one unit on a stand sets that distance, keeps the two units in line on a narrow base, and leaves both cylinder heads clear at the top."
     ]
    },
    {
